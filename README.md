@@ -1,4 +1,4 @@
-&lt;div align="center"&gt;
+
 
 # 👋 Hi, I'm Abdelfattah Mohamed
 
@@ -9,7 +9,6 @@
 [![Location](https://img.shields.io/badge/Location-Cairo,%20Egypt%20%7C%20Remote-ff9800?style=flat&logo=google-maps&logoColor=white)]()
 [![Email](https://img.shields.io/badge/Email-+201102788204-25D366?style=flat&logo=whatsapp&logoColor=white)]()
 
-&lt;/div&gt;
 
 ---
 
