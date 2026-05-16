@@ -43,52 +43,6 @@ Specialized in **Elastic Stack (ELK)**, **enterprise observability**, **data eng
 
 ---
 
-## 💼 Experience
-
-### 🔹 Senior Data, AI & Observability Engineer
-**Solutions by STC** (via VAS Integrated Solutions) — *Saudi Arabia / Remote*  
-*Apr 2025 – Present*
-
-- Led enterprise observability operations for **100+ servers** and **30+ enterprise services** across telecom environments
-- Architected a centralized **Elastic-based observability platform** integrating logs, metrics, APM, dashboards, alerting, and incident management
-- Managed hybrid migration from **Prometheus/Grafana to Elastic Stack** with zero downtime
-- Implemented **multi-tenant monitoring**, **SLO frameworks**, automated alert routing, and incident escalation integrated with **PagerDuty, Rootly, Slack, and ServiceNow**
-- Delivered GitOps automation for **Riyadh Parking** and **Argus** projects across DEV, TEST, STG, and PROD using **ArgoCD**
-- Onboarded enterprise services including **PAM, LDAP/SSO, Veeam, Commvault, Syslog, Infoblox, IronPort**
-
-### 🔹 Senior Data & AI Engineer
-**Pixonal — Environment Agency Abu Dhabi Account** — *UAE / Remote / Freelance*  
-*Dec 2023 – Mar 2025*
-
-- Led semantic data modeling and enterprise analytics architecture for **Llumen**, a decision intelligence platform
-- Designed scalable data pipelines and governance frameworks powering **20+ strategic dashboards** and AI insight workflows
-- Delivered production dashboards for **Air Quality, Compliance & Violations, Illegal Dumping Detection, Fleet Intelligence, and Incident Command Center**
-
-### 🔹 Senior Data & Integration Engineer
-**DXC Technology — Al Rajhi Bank Account** — *Egypt*  
-*Jul 2023 – Oct 2023*
-
-- Integrated **Elasticsearch** with IBM DataPower, Kafka, IBM CDC, JBoss, and enterprise applications using Logstash-based ETL
-- Designed **ECS-based data models** and observability standards aligned with **SAMA (Saudi Central Bank)** requirements
-- Developed a high-performance **Python monitoring agent for AIX** environments covering IBM WebSphere and IBM HTTP Server
-- Built ETL pipelines integrating **Oracle, DB2, Kafka, REST APIs, XML, JSON, JMS queues**
-
-### 🔹 Data Warehouse Engineer & MIS Analyst
-**Alex Bank — Intesa Sanpaolo Group** — *Egypt*  
-*Dec 2020 – Apr 2022*
-
-- Supported enterprise banking DWH operations across staging, integration, and reporting layers
-- Developed reporting solutions using **Informatica PowerCenter** and **Oracle**
-
-### 🔹 Cloud AI & Automation Engineer
-**Certified IT Consultants (CIC) — Talaat Moustafa Group (TMG)** — *Egypt*
-
-- Built AI chatbot solutions using **IBM Watson, Dialogflow, AWS Lex, Twilio, and SAP CAI**
-- Designed ETL engines and conversational data pipelines for enterprise automation
-- Implemented **UiPath automation** and NLP-based solutions for banking and real-estate use cases
-
----
-
 ## 🎓 Education
 
 - **Master of Business Administration (MBA)** — Strategic Management & AI for Business  
@@ -123,13 +77,12 @@ Specialized in **Elastic Stack (ELK)**, **enterprise observability**, **data eng
 
 - 💼 **LinkedIn:** [linkedin.com/in/eng-abdelfattah-mohamed](https://www.linkedin.com/in/eng-abdelfattah-mohamed/)
 - 🐙 **Previous GitHub:** [github.com/AbdelfattahMohamed](https://github.com/AbdelfattahMohamed/)
-- 📧 **Contact:** +20 110 278 8204
+- 📧 **Contact:** abdelfata7mohammed@gmail.com
 - 📍 **Location:** Cairo, Egypt (Open to Remote GCC roles)
 
 ---
 
-&lt;div align="center"&gt;
+
 
 ⭐ *This profile README is actively maintained. Check back for new repositories and contributions!*
 
-&lt;/div&gt;
